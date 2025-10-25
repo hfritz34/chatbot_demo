@@ -1,0 +1,26 @@
+# ========================================
+# Claude Chatbot Dependencies
+# ========================================
+
+# Anthropic Python SDK - Official client for Claude API
+# Handles API communication, message formatting, and streaming
+anthropic>=0.39.0
+
+# Python Dotenv - Environment variable management
+# Loads API keys and config from .env files securely
+python-dotenv>=1.0.0
+
+# Colorama - Cross-platform colored terminal text
+# Makes the chatbot interface more user-friendly and readable
+colorama>=0.4.6
+
+# Optional but recommended for enhanced features:
+# ------------------------------------------------
+
+# Rich - Beautiful terminal formatting and progress bars
+# Uncomment if you want fancy UI elements
+# rich>=13.0.0
+
+# Prompt Toolkit - Advanced input handling with autocomplete
+# Uncomment for better command-line experience
+# prompt-toolkit>=3.0.0
